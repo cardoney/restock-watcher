@@ -13,16 +13,16 @@
   },
   "dumdums-cream-soda-candymeup": {
     "since": "2026-10-26T04:34:08Z",
-    "status": "out_of_stock",
-    "unreadable_since": "2026-12-09T07:03:36Z"
+    "status": "out_of_stock"
   },
   "dumdums-cream-soda-candywarehouse": {
     "since": "2026-10-26T03:54:13Z",
-    "status": "out_of_stock"
+    "status": "out_of_stock",
+    "unreadable_since": "2026-12-09T22:20:32Z"
   },
   "dumdums-cream-soda-candywarehouse-search": {
-    "since": "2026-10-26T04:34:08Z",
-    "status": "out_of_stock"
+    "since": "2026-12-09T22:20:32Z",
+    "status": "in_stock"
   },
   "dumdums-cream-soda-spangler": {
     "since": "2026-12-08T00:43:56Z",
@@ -38,7 +38,8 @@
   },
   "needoh-calendar-fatbraintoys": {
     "since": "2026-10-26T04:34:08Z",
-    "status": "out_of_stock"
+    "status": "out_of_stock",
+    "unreadable_since": "2026-12-09T22:20:32Z"
   },
   "needoh-calendar-friendsnyc": {
     "since": "2026-11-02T03:44:42Z",
