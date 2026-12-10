@@ -33,13 +33,12 @@
     "status": "out_of_stock"
   },
   "dumdums-cream-soda-village": {
-    "since": "2026-10-30T23:54:08Z",
-    "status": "out_of_stock"
+    "since": "2026-12-10T10:33:57Z",
+    "status": "in_stock"
   },
   "needoh-calendar-fatbraintoys": {
     "since": "2026-10-26T04:34:08Z",
-    "status": "out_of_stock",
-    "unreadable_since": "2026-12-09T22:20:32Z"
+    "status": "out_of_stock"
   },
   "needoh-calendar-friendsnyc": {
     "since": "2026-11-02T03:44:42Z",
