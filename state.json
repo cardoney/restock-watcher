@@ -1,7 +1,8 @@
 {
   "banana-ball-box-official": {
     "since": "2026-10-21T18:02:40Z",
-    "status": "out_of_stock"
+    "status": "out_of_stock",
+    "unreadable_since": "2026-12-21T01:17:46Z"
   },
   "banana-ball-box-official-search": {
     "since": "2026-10-26T04:34:08Z",
@@ -42,11 +43,13 @@
   },
   "needoh-calendar-friendsnyc": {
     "since": "2026-11-02T03:44:42Z",
-    "status": "out_of_stock"
+    "status": "out_of_stock",
+    "unreadable_since": "2026-12-21T01:17:46Z"
   },
   "needoh-calendar-learningexpress-wilmington": {
     "since": "2026-10-26T04:00:49Z",
-    "status": "out_of_stock"
+    "status": "out_of_stock",
+    "unreadable_since": "2026-12-21T01:17:46Z"
   },
   "needoh-calendar-learningexpress-wilmington-search": {
     "since": "2026-10-26T04:34:08Z",
@@ -59,7 +62,8 @@
   },
   "needoh-calendar-therocket": {
     "since": "2026-11-02T03:44:42Z",
-    "status": "out_of_stock"
+    "status": "out_of_stock",
+    "unreadable_since": "2026-12-21T01:17:46Z"
   },
   "topps-finest-mega-dacardworld": {
     "since": "2026-10-23T18:04:29Z",
@@ -67,7 +71,8 @@
   },
   "topps-finest-mega-ehcards": {
     "since": "2026-11-14T14:59:00Z",
-    "status": "out_of_stock"
+    "status": "out_of_stock",
+    "unreadable_since": "2026-12-21T01:17:46Z"
   },
   "topps-finest-mega-gamestop": {
     "since": "2026-10-26T04:34:08Z",
@@ -76,11 +81,13 @@
   },
   "topps-finest-mega-giant": {
     "since": "2026-12-11T03:49:18Z",
-    "status": "out_of_stock"
+    "status": "out_of_stock",
+    "unreadable_since": "2026-12-21T01:17:46Z"
   },
   "topps-finest-mega-giant-2": {
     "since": "2026-10-23T18:04:28Z",
-    "status": "out_of_stock"
+    "status": "out_of_stock",
+    "unreadable_since": "2026-12-21T01:17:46Z"
   },
   "topps-finest-mega-giant-search": {
     "since": "2026-10-26T04:34:08Z",
